@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  calc-java:
+    build: ./calc-java
+    
+  calc-py:
+    build: ./calc-py
+    
+  dart-calc:
+    build: ./dart-calc
+    
+  game-java:
+    build: ./game-java
+    
+  rpsgame-py:
+    build: ./rpsgame-py
+    
+  site:
+    image: nginx:alpine
+    ports:
+      - "1111:80"
+    volumes:
+      - ./site:/usr/share/nginx/html
